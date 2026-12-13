@@ -1,0 +1,18 @@
+(S'##BEGINNING OF PROGRAM##'
+p0
+S'Tab Number '
+p1
+S'Move J [*]  X) 229.717   Y) 0.004   Z) 434.0   W) 92.386   P) 179.76   R) 92.386   T) 40.0   Speed-30 Ad 55 As 55 Dd 20 Ds 5 $F'
+p2
+S'Move J [*]  X) 229.78   Y) 0.0   Z) 494.032   W) 92.451   P) 179.77   R) 92.453   T) 40.0   Speed-35 Ad 55 As 55 Dd 20 Ds 5 $F'
+p3
+S'Move J [*]  X) 229.805   Y) 0.0   Z) 414.032   W) 92.349   P) 179.76   R) 92.348   T) 40.0   Speed-35 Ad 55 As 55 Dd 20 Ds 5 $F'
+p4
+S'Move J [*]  X) 229.918   Y) -239.757   Z) 413.95   W) 96.452   P) 179.766   R) 96.442   T) 40.0   Speed-35 Ad 55 As 55 Dd 20 Ds 5 $F'
+p5
+S'Move J [*]  X) 229.717   Y) 0.004   Z) 434.0   W) 92.386   P) 179.76   R) 92.386   T) 40.0   Speed-30 Ad 55 As 55 Dd 20 Ds 5 $F'
+p6
+S'Tab Number '
+p7
+tp8
+.

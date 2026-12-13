@@ -1,0 +1,46 @@
+(S'##BEGINNING OF PROGRAM##'
+p0
+S'Tab Number 1'
+p1
+S'Move J [*]  X) 229.528   Y) -0.01   Z) 393.92   W) 87.797   P) 179.74   R) 87.798   T) 40.0   Speed-25 Ad 15 As 10 Dd 20 Ds 5 $F'
+p2
+S'Move J [*]  X) 278.735   Y) -0.006   Z) 419.297   W) -89.993   P) 125.29   R) -89.988   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p3
+S'Move J [*]  X) 278.552   Y) -219.438   Z) 419.289   W) -30.003   P) 125.33   R) -90.046   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p4
+S'Move J [*]  X) 159.095   Y) -258.877   Z) 299.57   W) 9.974   P) 125.332   R) -89.995   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p5
+S'Move J [*]  X) 159.122   Y) -258.734   Z) 299.622   W) 19.711   P) 165.327   R) -90.303   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p6
+S'Move J [*]  X) 159.156   Y) -258.695   Z) 299.649   W) 19.671   P) 175.312   R) -90.349   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p7
+S'Wait T - wait time - Seconds-4'
+p8
+S'Move J [*]  X) 278.735   Y) -0.006   Z) 419.297   W) -89.993   P) 125.29   R) -89.988   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p9
+S'Move J [*]  X) 198.867   Y) -10.068   Z) 339.525   W) -89.969   P) 135.239   R) -90.141   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p10
+S'Move J [*]  X) 158.947   Y) -10.023   Z) 309.673   W) -89.972   P) 135.203   R) -90.162   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p11
+S'Move J [*]  X) 198.784   Y) -10.408   Z) 309.604   W) -87.108   P) 175.24   R) -90.242   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p12
+S'Wait T - wait time - Seconds-4'
+p13
+S'Move J [*]  X) 258.79   Y) -10.326   Z) 429.141   W) -87.35   P) 125.298   R) -90.225   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p14
+S'Move J [*]  X) 278.735   Y) -0.006   Z) 419.297   W) -89.993   P) 125.29   R) -89.988   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p15
+S'Move J [*]  X) 218.179   Y) 139.847   Z) 428.838   W) -145.459   P) 125.409   R) -90.28   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p16
+S'Move J [*]  X) 218.113   Y) 139.839   Z) 309.543   W) -145.468   P) 125.35   R) -90.447   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p17
+S'Move J [*]  X) 218.147   Y) 139.642   Z) 309.584   W) -145.407   P) 145.327   R) -90.386   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p18
+S'Move J [*]  X) 218.062   Y) 139.6   Z) 309.645   W) -155.002   P) 175.263   R) -89.978   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p19
+S'Wait T - wait time - Seconds-4'
+p20
+S'Move J [*]  X) 278.735   Y) -0.006   Z) 419.297   W) -89.993   P) 125.29   R) -89.988   T) 40.0   Speed-30 Ad 100 As 100 Dd 20 Ds 5 $F'
+p21
+tp22
+.
